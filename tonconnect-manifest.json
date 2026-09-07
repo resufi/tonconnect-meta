@@ -1,7 +1,7 @@
 {
-  "url": "https://resu.finance",
+  "url": "https://resu.fi",
   "name": "Resu",
-  "iconUrl": "https://resu.finance/icon.png",
-  "termsOfUseUrl": "https://resu.finance",
-  "privacyPolicyUrl": "https://resu.finance"
+  "iconUrl": "https://raw.githubusercontent.com/resufi/resu-token-meta/refs/heads/main/resu-jetton-icon.png",
+  "termsOfUseUrl": "https://resu.fi",
+  "privacyPolicyUrl": "https://resu.fi"
 }
