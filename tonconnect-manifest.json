@@ -1,7 +1,7 @@
 {
-  "url": "https://resufi.github.io/fe/",
+  "url": "https://app.resu.finance",
   "name": "Resu",
-  "iconUrl": "https://raw.githubusercontent.com/resufi/resu-token-meta/refs/heads/main/resu-jetton-icon.png",
-  "termsOfUseUrl": "https://resufi.github.io/fe/",
-  "privacyPolicyUrl": "https://resufi.github.io/fe/"
+  "iconUrl": "https://app.resu.finance/icon.png",
+  "termsOfUseUrl": "https://app.resu.finance",
+  "privacyPolicyUrl": "https://app.resu.finance"
 }
